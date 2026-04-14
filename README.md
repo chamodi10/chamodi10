@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hi, I'm Chamodi 👋
 
-<!--
-**chamodi10/chamodi10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Health ICT Undergraduate  
+💻 UI/UX Designer & Web Developer  
+🌱 Currently learning: Advanced Web Development  
 
-Here are some ideas to get you started:
+🚀 Projects
+- CodePlay – Kids coding platform
+- Sigma LMS – Smart learning system
+- Gizmo - Deeloped Frontend for Mobile Accessories Website 
+- Developed Hospital Facility Management System - Base Hospital Kamburupitiya
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🛠️ Skills
+- HTML, CSS, JavaScript
+- PHP, MySQL
+- UI/UX Design (Figma)
+
+📫 Contact
+- LinkedIn: [(https://www.linkedin.com/in/chamodi-lakshani-766648297/)]
+- Email : [chamodilakshani474@gmail.com]
